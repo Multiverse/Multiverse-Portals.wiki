@@ -1,1 +1,1 @@
-# Multiverse-Portals Command Reference
+# MV-Portals Command Reference
