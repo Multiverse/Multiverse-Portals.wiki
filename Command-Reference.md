@@ -1,6 +1,6 @@
 # MV-Portals Command Reference
 
-**Note: These docs are not finished!**
+**Note: These docs are preliminary; all commands are documented, but may need clarification or some inaccuracies fixed**
 
 ## <a name="list"></a>List Command
 #### Description:
