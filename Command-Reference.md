@@ -65,3 +65,15 @@ Destination can either another portal (`p:portalname`), world (`w:worldname`), p
 `mvp create, mvpc, mvpcreate`
 #### Permission:
 `multiverse.portal.create`
+
+# <a name="debug"></a>Debug mode
+#### Description:
+Instead of teleporting you to a place when you walk into a portal you will see the details about it. With no params, the command toggles the current on/off state.
+#### Usage:
+`/mvp debug [on|off]`
+#### Example:
+`/mvp debug`
+#### Aliases:
+`mvp debug, mvpd, mvpdebug`
+#### Permission:
+`multiverse.portal.debug`
