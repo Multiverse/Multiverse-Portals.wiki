@@ -11,6 +11,7 @@ If you're looking for the [Multiverse-core](https://github.com/Herocraft/Multive
 1. [MVP Wand](#wand)
 1. [Portal Information](#info)
 1. [Create Portal](#create)
+1. [Modify Portal](#modify)
 1. [Debug Mode](#debug)
 
 ## <a name="intro"></a>Introduction
@@ -32,8 +33,6 @@ This means that this command has one optional parameter, meaning you could type 
 #### Complex command example
 Let's look at the most complex example:   
 _NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to it's [actual documentation](#create)._
-
-
 
 ## <a name="list"></a>List Command
 #### Description:
@@ -99,7 +98,19 @@ Destination can either another portal (`p:portalname`), world (`w:worldname`), p
 #### Permission:
 `multiverse.portal.create`
 
-## <a name="debug"></a>Debug mode
+## <a name="modify></a>Modify Portal
+#### Description:
+Allows you to modify all values that can be set on the selected portal. The target portal must be [selected](#select) first if `-p [PORTAL]` is omitted. Values that can be set include owner, dest, and loc (owner, destination, and location, respectively)
+#### Usage:
+`/mvp modify {PROPERTY} [VALUE] -p [PORTAL]`
+#### Example:
+`/mvp modify owner Elizacat -p spaceportal`
+#### Aliases:
+`mvp modify, mvpm, mvpmodify`
+#### Permission:
+`multiverse.portal.modify`
+
+## <a name="debug"></a>Debug Mode
 #### Description:
 Instead of teleporting you to a place when you walk into a portal you will see the details about it. With no params, the command toggles the current on/off state.
 #### Usage:
