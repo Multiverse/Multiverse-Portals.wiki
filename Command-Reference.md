@@ -11,6 +11,7 @@ If you're looking for the [Multiverse-core](https://github.com/Herocraft/Multive
 1. [MVP Wand](#wand)
 1. [Portal Information](#info)
 1. [Create Portal](#create)
+1. [Remove Portal](#remove)
 1. [Modify Portal](#modify)
 1. [Debug Mode](#debug)
 
@@ -97,6 +98,18 @@ Destination can either another portal (`p:portalname`), world (`w:worldname`), p
 `mvp create, mvpc, mvpcreate`
 #### Permission:
 `multiverse.portal.create`
+
+## <a name="remove"></a>Remove Portal
+#### Description:
+Remove the portal whose name is given.
+#### Usage:
+`/mvp remove {NAME}`
+#### Example:
+`/mvp remove spaceportal`
+#### Aliases:
+`mvp remove, mvpr, mvpremove`
+#### Permission:
+`multiverse.portal.remove`
 
 ## <a name="modify"></a>Modify Portal
 #### Description:
