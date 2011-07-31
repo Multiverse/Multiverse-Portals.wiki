@@ -35,5 +35,19 @@ Gives a Portal Creation Wand (wooden axe by default), used to select areas for p
 `/mvp wand`
 #### Example:
 `/mvp wand`
+#### Aliases:
+`mvp wand, mvpw, mvpwand`
 #### Permission:
 `multiverse.portal.givewand`
+
+# <a name="info"><a>Portal information
+#### Description:
+Displays information about a portal.
+#### Usage:
+`/mvp info {PORTAL}`
+#### Example:
+`/mvp info spaceportal`
+#### Aliases:
+`mvp info, mvpi, mvpinfo`
+#### Permission:
+multiverse.portal.info
