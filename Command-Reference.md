@@ -98,9 +98,9 @@ Destination can either another portal (`p:portalname`), world (`w:worldname`), p
 #### Permission:
 `multiverse.portal.create`
 
-## <a name="modify></a>Modify Portal
+## <a name="modify"></a>Modify Portal
 #### Description:
-Allows you to modify all values that can be set on the selected portal. The target portal must be selected first if `-p [PORTAL]` is omitted. Values that can be set include owner, dest, and loc (owner, destination, and location, respectively)
+Allows you to modify all values that can be set on the selected portal. The target portal must be [selected](#select) first if `-p [PORTAL]` is omitted. Values that can be set include owner, dest, and loc (owner, destination, and location, respectively)
 #### Usage:
 `/mvp modify {PROPERTY} [VALUE] -p [PORTAL]`
 #### Example:
