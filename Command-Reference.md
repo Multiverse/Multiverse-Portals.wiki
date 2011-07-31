@@ -1,5 +1,27 @@
 # MV-Portals Command Reference
 
-#### NOTE: Multiverse-Portals is undergoing HEAVY construction. Therefore this page is blank until final syntaxes are decided. 
+**Note: These docs are not finished!**
 
-For help, use the `/mv` command in-game. Any Multiverse-Portals commands will start with `/mvp`
+## <a name="list"></a>List Command
+#### Description:
+Displays a listing of all portals.
+#### Usage:
+`/mvp list [WORLD]`
+#### Example:
+`/mvp list`
+
+`/mvp list space`
+#### Aliases:
+`mvp list, mvpl, mvplist`
+#### Permission:
+`multiverse.portal.list`
+
+## <a name="select"></a>Select command
+#### Description:
+Selects a portal so you can perform multiple modifications on it.
+#### Usage:
+`/mvp select {PORTAL}`
+#### Example:
+`/mvp select spaceportal`
+#### Permission:
+`multiverse.portal.select`
