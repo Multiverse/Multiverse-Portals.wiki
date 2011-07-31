@@ -51,3 +51,15 @@ Displays information about a portal.
 `mvp info, mvpi, mvpinfo`
 #### Permission:
 multiverse.portal.info
+
+# <a name="create"></a>Create portal
+#### Description:
+Creates a new portal, assuming you have a region selected (use the [wand](#wand) to select a region). Destination can be set to where you want the portal to go, otherwise it will be set to teleport all players to the position you were at when you created it (`here` can also be used as the destination for the same purpose).
+
+Destination can either another portal (`p:portalname`), world (`w:worldname`), position (e:WORLD:X,Y,Z[:PITCH:YAW]), or current position (`here`).
+#### Usage:
+`/mvp create {NAME} [DESTINATION]`
+#### Example:
+`/mvp create spaceportal space`
+#### Aliases:
+`mvp create, mvpc, mvpcreate`
