@@ -40,7 +40,7 @@ Gives a Portal Creation Wand (wooden axe by default), used to select areas for p
 #### Permission:
 `multiverse.portal.givewand`
 
-# <a name="info"><a>Portal information
+# <a name="info"></a>Portal information
 #### Description:
 Displays information about a portal.
 #### Usage:
