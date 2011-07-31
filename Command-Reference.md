@@ -63,3 +63,5 @@ Destination can either another portal (`p:portalname`), world (`w:worldname`), p
 `/mvp create spaceportal space`
 #### Aliases:
 `mvp create, mvpc, mvpcreate`
+#### Permission:
+`multiverse.portal.create`
