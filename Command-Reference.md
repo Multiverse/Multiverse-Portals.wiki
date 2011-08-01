@@ -25,15 +25,6 @@ In order to properly read this command reference, we'll walk through reading the
 Whenever reading this wiki or the in game `/mv` help, you should remember that items in __ALL CAPPS__ should be replaced with a variable. Items in lowercase should be typed exactly how they appear. 
 #### Optional vs. Required Params
 Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly braces (`{}`) are __REQUIRED__ 
-#### Simple command example
-Let's look at a simple one first:
-
-[`/mvinfo [WORLD]`](#info)
-
-This means that this command has one optional parameter, meaning you could type [`/mvinfo`](#info) __or__ [`/mvinfo world`](#info). Obviously the command will do different things with or without it's params. You can tell what those effects are by reading this wiki. 
-#### Complex command example
-Let's look at the most complex example:   
-_NOTE: This is the most complex command in MV2 and in order to use it correctly, please refer to it's [actual documentation](#create)._
 
 ## <a name="list"></a>List Command
 #### Description:
