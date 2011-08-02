@@ -1,7 +1,5 @@
 # MV-Portals Command Reference
 
-# Multiverse Command Reference
-
 If you're looking for the [Multiverse-core](https://github.com/Herocraft/Multiverse-Core/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 ## <a name="top"></a>Index
