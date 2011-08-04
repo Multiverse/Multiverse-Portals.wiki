@@ -1,7 +1,9 @@
 Multiverse-Portals is a complement to Multiverse that is relatively easy to use (like Multiverse-Core). Here is a short outline of how to use Multiverse-Portals to create gateways to your worlds!
 
 ##Introduction
+
 **PICTURE OF PORTAL GOES HERE LOLZ**
+
 **Multiverse-Portals** provides portals between worlds, similar to vanilla portals, except the destination can go ANYWHERE, as opposed to just the nether. Note that the Nether portal blocks (the purple things that make the portals make the weird sound) does not happen with these portals, but the portals can have water or lava placed into them for a more authentic experience. Multiverse-NetherPortals can be used to make portals that use the purple portal blocks and make the crazy sound (with the warp effect).
 
 ##Making your selection
