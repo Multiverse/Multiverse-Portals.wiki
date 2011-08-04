@@ -17,7 +17,7 @@ Third, you select the second corner, on the opposite portion.
 
 After this you now have your portal selection.
 
-##Making your portal do stuff
+##Making your portal
 Ok, you now have your portal selection. Now create it! Do:
 
 `/mvp create newportal`
@@ -26,4 +26,27 @@ Ok, you now have your portal selection. Now create it! Do:
 
 And **tada**! You have made your first portal!
 
-WRITEME: MORE STUFF
+##Make it go somewhere
+Now, to build your second portal! Make your selection on the second portal, just as above, then do:
+
+`/mvp create newportal2 p:newportal`
+
+Alternatively, you can use `w:worldname` to make it go to another world's spawn, or `here` to make the portal go to the position you were at when you ran the command, or other advanced things (refer to the documentation).
+
+##Modify the original portal
+Now, you want your original portal to go to the second portal! Easy enough:
+
+`/mvp select newportal`
+
+To select your original portal (since it's made), and then do:
+
+`/mvp modify dest p:newportal2`
+
+To make it go to the new portal.
+
+##Removing the portal
+So you're sick of your portal and want it gone? Well, destroying the edge blocks won't work (this is intentional), but you can do this:
+
+`/mvp remove newportal`
+
+And your original portal is destroyed. Note all portals linking to it will now be **broken**!
