@@ -2,50 +2,73 @@ Multiverse-Portals is a complement to Multiverse that is relatively easy to use 
 
 ##Introduction
 
-**PICTURE OF PORTAL GOES HERE LOLZ**
-
-**Multiverse-Portals** provides portals between worlds, similar to vanilla portals, except the destination can go ANYWHERE, as opposed to just the nether. Note that the Nether portal blocks (the purple things that make the portals make the weird sound) does not happen with these portals, but the portals can have water or lava placed into them for a more authentic experience. Multiverse-NetherPortals can be used to make portals that use the purple portal blocks and make the crazy sound (with the warp effect).
-
-##Making your selection
-To create your first portal, you must select the region to make the portal. It must be a rectangular region, and can be three-dimensional. First, give yourself the portal tool (/mvp wand). Second, start by selecting the first corner.
-
-**PICTURE OF MAKING FIRST SELECTION GOES HERE**
-
-Third, you select the second corner, on the opposite portion.
-
-**PICTURE OF MAKING SECOND SELECTION GOES HERE**
-
-After this you now have your portal selection.
+**Multiverse-Portals** provides portals between worlds, similar to vanilla portals, except the destination can go ANYWHERE, as opposed to just the nether. Note that the Nether portal blocks (the purple things that make the portals make the weird sound) __will not fill these portals__, but the portals can have water or lava placed into them for a more authentic experience. If you're seeking a multi-world authentic expierence, you should check out [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki).
 
 ##Making your portal
-Ok, you now have your portal selection. Now create it! Do:
+A portal can be constructed out of ANYTHING. Yes. Anything. Even Nothing. Step 1 of creating a Multiverse Portal is to create the 'Portal Frame'. Here are a few examples:
 
-`/mvp create newportal`
+[[images/sampleportals.png]]
 
-**PICTURE OF PORTAL CREATION GOES HERE**
+For this tutorial, I will be working with this portal I have made out of wool:
 
-And **tada**! You have made your first portal!
+[[images/sampleportal.png]]
+
+## Getting a wand
+
+Portals are constructed with a wand. To get one simply type `/mvp wand`. You should see something like this (but you may not, keep reading):
+[[images/portalwand.png]]
+
+
+If you see:
+[[images/usingworldedit.png]]
+
+Then WorldEdit has been detected on your server. If you're using WorldEdit, simply use that plugin to perform your selections!
+
+
+
+##Making your selection
+First click on one corner of your portal. In our example, I will be __left clicking__ the __green wool__ block.
+
+[[images/first.png]]
+You should then see 'First position set to...'
+
+Then __right click__ the other corner. In my example, the __red wool__.
+
+[[images/second.png]]
+
+After this you now have your portal __selection__ but the portal is __not__ created yet. Read on.
+
+##Making the actual portal
+Ok, you now have your portal selection. One of the things that felt awkward in MultiVerse 1 was not being able to set a destination on creation. That has changed in MV2. If you have decided where you want your portal to go:
+
+`/mvp create newportal w:world:se` or `/mvp create newportal e:world:23,43,1` or `/mvp create newportal p:otherportal`
+
+These are just a __few__ examples. Please see the [[Create Command|Command-Reference#create]] for more details.
+
+After you type one of these you should receive a message:
+
+[[images/created.png]]
+
+**TADA!** You have made your first portal!
 
 ##Make it go somewhere
-Now, to build your second portal! Make your selection on the second portal, just as above, then do:
+*__NOTE: __ This only applies if you did not set the destination when you created the portal. However, if you ever want to change where a portal goes, this is the same process.*
 
-`/mvp create newportal2 p:newportal`
+Let's say you create portals `portal` and `portal2`. You want them to go to each other. When creating `portal` portal 2 did not exist, so you had to type `/mvp create portal` with no destination. Then you created `portal2` via `/mvp create portal2 p:portal`. Let's set the destination of `portal` to `p:portal2`.
 
-Alternatively, you can use `w:worldname` to make it go to another world's spawn, or `here` to make the portal go to the position you were at when you ran the command, or other advanced things (refer to the documentation).
+First make sure `portal` is selected.
+`/mvp select portal`
 
-##Modify the original portal
-Now, you want your original portal to go to the second portal! Easy enough:
+_**PROTIP: ** If you just type `/mvp select` Multiverse-Portals will tell you what portal you have currently selected._
 
-`/mvp select newportal`
-
-To select your original portal (since it's made), and then do:
+Then:
 
 `/mvp modify dest p:newportal2`
 
-To make it go to the new portal.
+Alternatively, you can use `w:worldname` to make it go to another world's spawn, or `here` to make the portal go to the position you were at when you ran the command, or other advanced things. See the [[Destination Documentation]]
 
 ##Removing the portal
-So you're sick of your portal and want it gone? Well, destroying the edge blocks won't work (this is intentional), but you can do this:
+So you're sick of your portal and want it gone? Well, destroying the edge blocks won't work (this is intentional so you could make a frame, and then delete it to create an invisible portal), but you can do this:
 
 `/mvp remove newportal`
 
