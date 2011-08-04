@@ -36,7 +36,8 @@ Then __right click__ the other corner. In my example, the __red wool__.
 
 [[images/second.png]]
 
-After this you now have your portal __selection__ but the portal is __not__ created yet. Read on.
+After this you now have your portal __selection__ but the portal is __not__ created yet. Read on.   
+_**NOTE: ** Take note of the value in orange if you're NOT using WorldEdit (although it does this too). This value is the volume of your portal: x*y*z. If it's several thousand, you most likely started a selection somewhere and forgot about it. Make sure to left and right click until this number is reasonable._
 
 ##Making the actual portal
 Ok, you now have your portal selection. One of the things that felt awkward in MultiVerse 1 was not being able to set a destination on creation. That has changed in MV2. If you have decided where you want your portal to go:
