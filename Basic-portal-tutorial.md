@@ -53,14 +53,14 @@ After you type one of these you should receive a message:
 **TADA!** You have made your first portal!
 
 ##Make it go somewhere
-*__NOTE: __ This only applies if you did not set the destination when you created the portal. However, if you ever want to change where a portal goes, this is the same process.*
+_**NOTE:** This only applies if you did not set the destination when you created the portal. However, if you ever want to change where a portal goes, this is the same process._
 
 Let's say you create portals `portal` and `portal2`. You want them to go to each other. When creating `portal` portal 2 did not exist, so you had to type `/mvp create portal` with no destination. Then you created `portal2` via `/mvp create portal2 p:portal`. Let's set the destination of `portal` to `p:portal2`.
 
 First make sure `portal` is selected.
 `/mvp select portal`
 
-_**PROTIP: ** If you just type `/mvp select` Multiverse-Portals will tell you what portal you have currently selected._
+_**PROTIP:** If you just type `/mvp select` Multiverse-Portals will tell you what portal you have currently selected._
 
 Then:
 
