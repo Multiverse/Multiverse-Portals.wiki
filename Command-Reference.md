@@ -1,20 +1,20 @@
 If you're looking for the [Multiverse-core](https://github.com/Herocraft/Multiverse-Core/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 ## <a name="top"></a>Index
-1. [Introduction](#intro)
-1. [List Command](#list)
-1. [Select Command](#select)
-1. [MVP Wand](#wand)
-1. [Portal Information](#info)
-1. [Create Portal](#create)
-1. [Remove Portal](#remove)
-1. [Modify Portal](#modify)
-1. [Debug Mode](#debug)
+1. [Introduction](#wiki-intro)
+1. [List Command](#wiki-list)
+1. [Select Command](#wiki-select)
+1. [MVP Wand](#wiki-wand)
+1. [Portal Information](#wiki-info)
+1. [Create Portal](#wiki-create)
+1. [Remove Portal](#wiki-remove)
+1. [Modify Portal](#wiki-modify)
+1. [Debug Mode](#wiki-debug)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
-[`/mv`](#help)
+[`/mv`](/Herocraft/Multiverse-Core/wiki/Command-Reference#wiki-help)
 
 In order to properly read this command reference, we'll walk through reading the "usage" of a command. 
 #### Command Case
@@ -74,7 +74,7 @@ multiverse.portal.info
 
 ## <a name="create"></a>Create Portal
 #### Description:
-Creates a new portal, assuming you have a region selected (use the [wand](#wand) to select a region). Destination can be set to where you want the portal to go, otherwise it will be set to teleport all players to the position you were at when you created it (`here` can also be used as the destination for the same purpose).
+Creates a new portal, assuming you have a region selected (use the [wand](#wiki-wand) to select a region). Destination can be set to where you want the portal to go, otherwise it will be set to teleport all players to the position you were at when you created it (`here` can also be used as the destination for the same purpose).
 
 Destination can either another portal (`p:portalname`), world (`w:worldname`), position (e:WORLD:X,Y,Z[:PITCH:YAW]), or current position (`here`).
 #### Usage:
@@ -100,7 +100,7 @@ Remove the portal whose name is given.
 
 ## <a name="modify"></a>Modify Portal
 #### Description:
-Allows you to modify all values that can be set on the selected portal. The target portal must be [selected](#select) first if `-p [PORTAL]` is omitted. Values that can be set include owner, dest, and loc (owner, destination, and location, respectively)
+Allows you to modify all values that can be set on the selected portal. The target portal must be [selected](#wiki-select) first if `-p [PORTAL]` is omitted. Values that can be set include owner, dest, and loc (owner, destination, and location, respectively)
 #### Usage:
 `/mvp modify {PROPERTY} [VALUE] -p [PORTAL]`
 #### Example:
