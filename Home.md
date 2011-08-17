@@ -11,3 +11,4 @@
 ## Advanced
 
  * A complete [[Command Reference]]
+ * Find out all the different types of places portals can go: [The Multiverse Destination Guide](https://github.com/Herocraft/Multiverse-Core/wiki/Destinations)
