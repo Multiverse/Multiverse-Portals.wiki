@@ -4,5 +4,10 @@
 # <center><span style="font-size:30px;font-weight:bold">[Core](https://github.com/Herocraft/Multiverse-Core/wiki) | Portals | [NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki)</font></center>
 
 ## Basics
- * A complete [[Command Reference]]
+ 
+ * Installing [[Multiverse-Portals|Installing-Portals]]
  * A [[Basic portal tutorial]]
+
+## Advanced
+
+ * A complete [[Command Reference]]
