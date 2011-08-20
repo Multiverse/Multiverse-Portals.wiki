@@ -109,6 +109,10 @@ Allows you to modify all values that can be set on the selected portal. The targ
 `mvp modify, mvpm, mvpmodify`
 #### Permission:
 `multiverse.portal.modify`
+#### PROPERTIES that can be changed:
+*   `owner`
+*   `dest` or `destination`
+*   `loc` or `location`
 
 ## <a name="debug"></a>Debug Mode
 #### Description:
