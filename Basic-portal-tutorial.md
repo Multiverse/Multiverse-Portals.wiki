@@ -66,7 +66,7 @@ Then:
 
 `/mvp modify dest p:newportal2`
 
-Alternatively, you can use `w:worldname` to make it go to another world's spawn, or `here` to make the portal go to the position you were at when you ran the command, or other advanced things. See the [[Destination Documentation]]
+Alternatively, you can use `w:worldname` to make it go to another world's spawn, or `here` to make the portal go to the position you were at when you ran the command, or other locations: see [The Multiverse Destination Guide](https://github.com/Herocraft/Multiverse-Core/wiki/Destinations) for more details on all available destinations.
 
 ##Removing the portal
 So you're sick of your portal and want it gone? Well, destroying the edge blocks won't work (this is intentional so you could make a frame, and then delete it to create an invisible portal), but you can do this:
