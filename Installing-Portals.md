@@ -1,6 +1,6 @@
 Multiverse-Portals is very easy to install.
 
-### Step 1: Make sure you have at least CraftBukkit Recommended Build(AB)
+### Step 1: Make sure you have at least CraftBukkit Recommended Build(RB)
 Grab latest version from [here](http://ci.bukkit.org/job/dev-CraftBukkit/Recommended/).
 
 ### Step 2: Make sure you have the very latest Multiverse-Core Awesome Build(AB)
