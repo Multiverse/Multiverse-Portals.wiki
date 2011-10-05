@@ -2,7 +2,7 @@ Multiverse-Portals is a complement to Multiverse that is relatively easy to use 
 
 ##Introduction
 
-**Multiverse-Portals** provides portals between worlds, similar to vanilla portals, except the destination can go ANYWHERE, as opposed to just the nether. Note that the Nether portal blocks (the purple things that make the portals make the weird sound) __will not fill these portals__, but the portals can have water or lava placed into them for a more authentic experience. If you're seeking a multi-world authentic experience, you should check out [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki).
+**Multiverse-Portals** provides portals between worlds, similar to vanilla portals, except the destination can go ANYWHERE, as opposed to just the nether. Note that the Nether portal blocks (the purple things that make the portals make the weird sound) __will not fill these portals__, but the portals can have water or lava placed into them for a more authentic experience. If you're seeking a multi-world authentic experience, you should check out [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki).
 
 ##Making your portal
 A portal can be constructed out of ANYTHING. Yes. Anything. Even Nothing. Step 1 of creating a Multiverse Portal is to create the 'Portal Frame'. Here are a few examples:
@@ -66,7 +66,7 @@ Then:
 
 `/mvp modify dest p:newportal2`
 
-Alternatively, you can use `w:worldname` to make it go to another world's spawn, or `here` to make the portal go to the position you were at when you ran the command, or other locations: see [The Multiverse Destination Guide](https://github.com/Herocraft/Multiverse-Core/wiki/Destinations) for more details on all available destinations.
+Alternatively, you can use `w:worldname` to make it go to another world's spawn, or `here` to make the portal go to the position you were at when you ran the command, or other locations: see [The Multiverse Destination Guide](https://github.com/Multiverse/Multiverse-Core/wiki/Destinations) for more details on all available destinations.
 
 ##Removing the portal
 So you're sick of your portal and want it gone? Well, destroying the edge blocks won't work (this is intentional so you could make a frame, and then delete it to create an invisible portal), but you can do this:
