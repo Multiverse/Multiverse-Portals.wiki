@@ -1,4 +1,4 @@
-If you're looking for the [Multiverse-core](https://github.com/Herocraft/Multiverse-Core/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Herocraft/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
+If you're looking for the [Multiverse-core](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
 ## <a name="top"></a>Index
 1. [Introduction](#wiki-intro)
@@ -14,7 +14,7 @@ If you're looking for the [Multiverse-core](https://github.com/Herocraft/Multive
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
-[`/mv`](/Herocraft/Multiverse-Core/wiki/Command-Reference#wiki-help)
+[`/mv`](https://www.github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-help)
 
 In order to properly read this command reference, we'll walk through reading the "usage" of a command. 
 #### Command Case
