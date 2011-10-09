@@ -70,7 +70,7 @@ Displays information about a portal.
 #### Aliases:
 `mvp info, mvpi, mvpinfo`
 #### Permission:
-multiverse.portal.info
+`multiverse.portal.info`
 
 ## <a name="create"></a>Create Portal
 #### Description:
