@@ -113,6 +113,9 @@ Allows you to modify all values that can be set on the selected portal. The targ
 *   `owner`
 *   `dest` or `destination`
 *   `loc` or `location`
+*   `price`
+*   `curr` or `currency`
+*   `safe`
 
 ## <a name="debug"></a>Debug Mode
 #### Description:
