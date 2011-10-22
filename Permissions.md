@@ -3,6 +3,21 @@ Multiverse-Portals allows you to control who can use portals via permissions! Wh
 
 For this reason, Portals are case__insensitive__, meaning `MyPortal` is the __same__ as `myportal`.
 
-**NOTE:** Ensure you have opfallback **disabled** in your Multiverse-Core `config.yml`. If `opfallback` is set to `true` (and it is by default currently) _anyone_ can use _any_ portal.
+## Note 1
+If players do not have `multiverse.access.WORLDNAME` (the world access permission) of the destination of the portal they will be denied access. Here's an example:
 
-If you give a user `multiverse.portal.access.*` they can go use all portals.
+*Portal A* (in world) goes to *Portal C* (in world3)
+Player `fernferret` **has**:   
+`multiverse.portal.access.*` and `multiverse.access.world`   
+**but not**
+`multiverse.access.world3`   
+
+He will be **denied access** to use *Portal C*.
+
+## Note 2
+If you would like to **let all of your users use _all portals_ and go to _all worlds_**, use the following commands:   
+NOTE: These var names may not be right... Need to double check the names...
+
+`/mv conf enforceaccess false`
+
+`/mvp conf enforceportalaccess false`
