@@ -3,6 +3,11 @@ Multiverse-Portals allows you to control who can use portals via permissions! Wh
 
 For this reason, Portals are case__insensitive__, meaning `MyPortal` is the __same__ as `myportal`.
 
+## <a name="exemptions" href="#wiki-exemptions">•</a>Exemptions
+If you have certain groups that you want to exempt from payments, you can give those groups the specific exemption permission:
+`multiverse.portal.exempt.PORTALNAME`.
+
+
 ## Note 1
 If players do not have `multiverse.access.WORLDNAME` (the world access permission) of the destination of the portal they will be denied access. Here's an example:
 
