@@ -1,5 +1,5 @@
 ## <a name="perm" href="#wiki-exemptions">•</a>Multiverse Portals Permissions
-Multiverse-Portals allows you to control who can use portals via permissions! When you create a portal, it automatically creates a permission: `multiverse.portal.access.PORTALNAME`. If a player _has_ `multiverse.portal.access.PORTALNAME`, then they can enter that world.
+Multiverse-Portals allows you to control who can use portals via permissions! When you create a portal, it automatically creates a permission: `multiverse.portal.access.PORTALNAME`. If a player _has_ `multiverse.portal.access.PORTALNAME`, then they can use that portal.
 
 For this reason, Portals are case__insensitive__, meaning `MyPortal` is the __same__ as `myportal`.
 
