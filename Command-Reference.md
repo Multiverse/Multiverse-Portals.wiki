@@ -29,6 +29,9 @@ Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly brac
 ## <a name="list" href="#wiki-list">•</a>List Command
 #### Description:
 Displays a listing of all portals.
+
+[[images/portallist.png]]
+
 #### Usage:
 `/mvp list [WORLD]`
 #### Example:
