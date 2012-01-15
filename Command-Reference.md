@@ -1,6 +1,6 @@
 If you're looking for the [Multiverse-core](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference) or [Multiverse-NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki/Command-Reference) Command References, click the links!
 
-## <a name="top"></a>Index
+## <a name="top" href="#wiki-top">•</a>Index
 1. [Introduction](#wiki-intro)
 1. [List Command](#wiki-list)
 1. [Select Command](#wiki-select)
@@ -13,7 +13,7 @@ If you're looking for the [Multiverse-core](https://github.com/Multiverse/Multiv
 
 ---
 
-## <a name="intro"></a>Introduction
+## <a name="intro" href="#wiki-intro">•</a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
 [`/mv`](https://www.github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-help)
@@ -24,7 +24,9 @@ Whenever reading this wiki or the in game `/mv` help, you should remember that i
 #### Optional vs. Required Params
 Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly braces (`{}`) are __REQUIRED__ 
 
-## <a name="list"></a>List Command
+---
+
+## <a name="list" href="#wiki-list">•</a>List Command
 #### Description:
 Displays a listing of all portals.
 #### Usage:
@@ -40,7 +42,7 @@ Displays a listing of all portals.
 
 ---
 
-## <a name="select"></a>Select Command
+## <a name="select" href="#wiki-select">•</a>Select Command
 #### Description:
 Selects a portal so you can perform multiple modifications on it.
 #### Usage:
@@ -54,7 +56,7 @@ Selects a portal so you can perform multiple modifications on it.
 
 ---
 
-## <a name="wand"></a>MVP Wand
+## <a name="wand" href="#wiki-wand">•</a>MVP Wand
 #### Description:
 Gives a Portal Creation Wand (wooden axe by default), used to select areas for portal creation. This will only work if you are NOT using WorldEdit, unless the WorldEdit or MultiVerse wands are changed to a different item.
 #### Usage:
@@ -68,7 +70,7 @@ Gives a Portal Creation Wand (wooden axe by default), used to select areas for p
 
 ---
 
-## <a name="info"></a>Portal information
+## <a name="info" href="#wiki-info">•</a>Portal information
 #### Description:
 Displays information about a portal.
 #### Usage:
@@ -82,7 +84,7 @@ Displays information about a portal.
 
 ---
 
-## <a name="create"></a>Create Portal
+## <a name="create" href="#wiki-create">•</a>Create Portal
 #### Description:
 Creates a new portal, assuming you have a region selected (use the [wand](#wiki-wand) to select a region). Destination can be set to where you want the portal to go, otherwise it will be set to teleport all players to the position you were at when you created it (`here` can also be used as the destination for the same purpose).
 
@@ -98,7 +100,7 @@ Destination can either another portal (`p:portalname`), world (`w:worldname`), p
 
 ---
 
-## <a name="remove"></a>Remove Portal
+## <a name="remove" href="#wiki-remove">•</a>Remove Portal
 #### Description:
 Remove the portal whose name is given.
 #### Usage:
@@ -112,7 +114,7 @@ Remove the portal whose name is given.
 
 ---
 
-## <a name="modify"></a>Modify Portal
+## <a name="modify" href="#wiki-modify">•</a>Modify Portal
 #### Description:
 Allows you to modify all values that can be set on the selected portal. The target portal must be [selected](#wiki-select) first if `-p [PORTAL]` is omitted. Values that can be set include owner, dest, and loc (owner, destination, and location, respectively)
 #### Usage:
@@ -133,7 +135,7 @@ Allows you to modify all values that can be set on the selected portal. The targ
 
 ---
 
-## <a name="debug"></a>Debug Mode
+## <a name="debug" href="#wiki-debug">•</a>Debug Mode
 #### Description:
 Instead of teleporting you to a place when you walk into a portal you will see the details about it. With no params, the command toggles the current on/off state.
 #### Usage:
