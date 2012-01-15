@@ -11,6 +11,8 @@ If you're looking for the [Multiverse-core](https://github.com/Multiverse/Multiv
 1. [Modify Portal](#wiki-modify)
 1. [Debug Mode](#wiki-debug)
 
+---
+
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
 
@@ -36,6 +38,8 @@ Displays a listing of all portals.
 #### Permission:
 `multiverse.portal.list`
 
+---
+
 ## <a name="select"></a>Select Command
 #### Description:
 Selects a portal so you can perform multiple modifications on it.
@@ -47,6 +51,8 @@ Selects a portal so you can perform multiple modifications on it.
 `mvp wand, mvpw, mvpwand`
 #### Permission:
 `multiverse.portal.select`
+
+---
 
 ## <a name="wand"></a>MVP Wand
 #### Description:
@@ -60,6 +66,8 @@ Gives a Portal Creation Wand (wooden axe by default), used to select areas for p
 #### Permission:
 `multiverse.portal.givewand`
 
+---
+
 ## <a name="info"></a>Portal information
 #### Description:
 Displays information about a portal.
@@ -71,6 +79,8 @@ Displays information about a portal.
 `mvp info, mvpi, mvpinfo`
 #### Permission:
 `multiverse.portal.info`
+
+---
 
 ## <a name="create"></a>Create Portal
 #### Description:
@@ -86,6 +96,8 @@ Destination can either another portal (`p:portalname`), world (`w:worldname`), p
 #### Permission:
 `multiverse.portal.create`
 
+---
+
 ## <a name="remove"></a>Remove Portal
 #### Description:
 Remove the portal whose name is given.
@@ -97,6 +109,8 @@ Remove the portal whose name is given.
 `mvp remove, mvpr, mvpremove`
 #### Permission:
 `multiverse.portal.remove`
+
+---
 
 ## <a name="modify"></a>Modify Portal
 #### Description:
@@ -116,6 +130,8 @@ Allows you to modify all values that can be set on the selected portal. The targ
 *   `price`
 *   `curr` or `currency`
 *   `safe`
+
+---
 
 ## <a name="debug"></a>Debug Mode
 #### Description:
