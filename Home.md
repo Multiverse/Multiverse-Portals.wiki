@@ -8,6 +8,8 @@
  * Installing [[Multiverse-Portals|Installing-Portals]]
  * A [[Basic portal tutorial]]
 
+---
+
 ## Advanced
 
  * A complete [[Command Reference]]
