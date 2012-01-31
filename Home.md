@@ -1,7 +1,7 @@
 #The Multiverse Portals Wiki
 
-<center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
 ## <center>[Core](https://github.com/Multiverse/Multiverse-Core/wiki) | Portals | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | [SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki) | [Adventure(β)](https://github.com/Multiverse/Multiverse-Adventure/wiki) | [Inventories(β)](https://github.com/Multiverse/Multiverse-Inventories/wiki)</center>
+<center>![Multiverse 2 Logo](http://i.minus.com/idImGQHLk.png)</center>
 
 ## Basics
  
