@@ -1,3 +1,7 @@
+#Permissions
+
+_NOTE: Are you looking for [[the List of all MV Portals Permissions|Big List O Permissions]]?_
+
 ## <a name="perm" href="#wiki-exemptions">•</a>Multiverse Portals Permissions
 Multiverse-Portals allows you to control who can use portals via permissions! When you create a portal, it automatically creates a permission: `multiverse.portal.access.PORTALNAME`. If a player _has_ `multiverse.portal.access.PORTALNAME`, then they can use that portal.
 
