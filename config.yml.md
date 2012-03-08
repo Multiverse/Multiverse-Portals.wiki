@@ -42,6 +42,10 @@ enforceportalaccess: true
 # between portal uses.
 portalcooldown: 1000
 
+# Allows automatic removal of any water, lava, or portal
+# blocks in a portal after "/mvp remove".
+clearonremove: false
+
 # This just signifies the version number so we can see what version of config you have.
 # NEVER TOUCH THIS VALUE
 version: 2.6
