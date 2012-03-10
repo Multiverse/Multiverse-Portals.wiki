@@ -55,16 +55,16 @@ After you type one of these you should receive a message:
 ##Make it go somewhere
 _**NOTE:** This only applies if you did not set the destination when you created the portal. However, if you ever want to change where a portal goes, this is the same process._
 
-Let's say you create portals `portal` and `portal2`. You want them to go to each other. When creating `portal` portal 2 did not exist, so you had to type `/mvp create portal` with no destination. Then you created `portal2` via `/mvp create portal2 p:portal`. Let's set the destination of `portal` to `p:portal2`.
+Let's say you create portals `portal_a` and `portal_b`. You want them to go to each other. When creating `portal_a` portal_b did not exist, so you had to type `/mvp create portal_a` with no destination. Then you created `portal_b` via `/mvp create portal_b p:portal_a`.
 
-First make sure `portal` is selected.
-`/mvp select portal`
+Now, let's set the destination of `portal` to `p:portal2`:
 
-_**PROTIP:** If you just type `/mvp select` Multiverse-Portals will tell you what portal you have currently selected._
+First make sure `portal_a` is selected. (If you just type `/mvp select` Multiverse-Portals will tell you what portal you have currently selected.)
 
-Then:
+`/mvp select portal_a`
 
-`/mvp modify dest p:newportal2`
+Then set the destination.
+`/mvp modify dest p:portal_b`
 
 Alternatively, you can use `w:worldname` to make it go to another world's spawn, or `here` to make the portal go to the position you were at when you ran the command, or other locations: see [The Multiverse Destination Guide](https://github.com/Multiverse/Multiverse-Core/wiki/Destinations) for more details on all available destinations.
 
