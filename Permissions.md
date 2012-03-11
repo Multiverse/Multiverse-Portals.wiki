@@ -5,7 +5,7 @@ _NOTE: Are you looking for [[the List of all MV Portals Permissions|Big List O P
 ## <a name="perm" href="#wiki-exemptions">•</a>Multiverse Portals Permissions
 Multiverse-Portals allows you to control who can use portals via permissions! When you create a portal, it automatically creates a permission: `multiverse.portal.access.PORTALNAME`. If a player _has_ `multiverse.portal.access.PORTALNAME`, then they can use that portal.
 
-For this reason, Portals are case__insensitive__, meaning `MyPortal` is the __same__ as `myportal`.
+For this reason, Portals are case __insensitive__, meaning `MyPortal` is the __same__ as `myportal`.
 
 ## <a name="exemptions" href="#wiki-exemptions">•</a>Exemptions
 If you have certain groups that you want to exempt from payments, you can give those groups the specific exemption permission:
