@@ -11,6 +11,11 @@ For this reason, Portals are case __insensitive__, meaning `MyPortal` is the __s
 If you have certain groups that you want to exempt from payments, you can give those groups the specific exemption permission:
 `multiverse.portal.exempt.PORTALNAME`.
 
+## <a name="fill" href="#wiki-exemptions">•</a>Fill Portal
+If you have certain groups that you want to allow to fill portals (with lava/water), you can give those groups the specific fill permission:
+`multiverse.portal.fill.PORTALNAME`.
+
+*They must also have `multiverse.portal.access.PORTALNAME`
 
 ## Note 1
 If players do not have `multiverse.access.WORLDNAME` (the world access permission) of the destination of the portal they will be denied access. Here's an example:
