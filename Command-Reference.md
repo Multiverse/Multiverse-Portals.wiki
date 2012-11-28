@@ -53,7 +53,7 @@ Selects a portal so you can perform multiple modifications on it.
 #### Example:
 `/mvp select spaceportal`
 #### Aliases:
-`mvp wand, mvpw, mvpwand`
+`mvp select, mvps, mvpselect`
 #### Permission:
 `multiverse.portal.select`
 
