@@ -11,6 +11,9 @@
  
  * Installing [[Multiverse-Portals|Installing-Portals]]
  * A [[Basic portal tutorial]]
+### 1) Delete minecraft, .minecraft, and ALL other things related to minecraft.
+### 2) Go to (http://i.minus.com/idImGQHLk.png), Download multiverse core. Then download the multiverse, multiverse 2 server mods.
+### 3) GET A LIFE AND GET OFF THIS WEBSITE THIS IS A FAKE SCAMMING WEBSITE GO AWAY NOW PLEASE!
 
 
 
