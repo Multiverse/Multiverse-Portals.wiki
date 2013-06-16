@@ -1,4 +1,4 @@
-#Big List O Permissions
+#Big List Of Permissions
 
 TODO: Write this. Sorry. I'm a slacker.
 
