@@ -57,7 +57,7 @@ _**NOTE:** This only applies if you did not set the destination when you created
 
 Let's say you create portals `portal_a` and `portal_b`. You want them to go to each other. When creating `portal_a` portal_b did not exist, so you had to type `/mvp create portal_a` with no destination. Then you created `portal_b` via `/mvp create portal_b p:portal_a`.
 
-Now, let's set the destination of `portal` to `p:portal2`:
+Now, let's set the destination of `portal_a` to `p:portal_b`:
 
 First make sure `portal_a` is selected. (If you just type `/mvp select` Multiverse-Portals will tell you what portal you have currently selected.)
 
