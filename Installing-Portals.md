@@ -9,7 +9,7 @@ Grab latest version from [here](http://dev.bukkit.org/server-mods/multiverse-cor
 If you need help installing Multiverse-Core, [here's a short how-to](https://github.com/Multiverse/Multiverse-Core/wiki/Install-Multiverse-Core).
 
 ### Step 3: Download the latest Multiverse-Portals Awesome Build(AB)
-Grab latest version from [here](http://dev.bukkit.org/bukkit-plugins/multiverse-signportals/) or [from our repository](http://ci.onarandombox.com/view/Multiverse/job/Multiverse-SignPortals/). Put it in your plugins folder.
+Grab latest version from [here](http://dev.bukkit.org/bukkit-plugins/multiverse-portals/) or [from our repository](http://ci.onarandombox.com/view/Multiverse/job/Multiverse-Portals/). Put it in your plugins folder.
 
 ### Step 4: Start your server
 Go.
