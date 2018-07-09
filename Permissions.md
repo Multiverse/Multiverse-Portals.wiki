@@ -1,6 +1,4 @@
-#Permissions
-
-_NOTE: Are you looking for [[the List of all MV Portals Permissions|Big List O Permissions]]?_
+_NOTE: Are you looking for [[the List of all MV Portals Permissions|Big-list-of-permissions]]?_
 
 ## <a name="perm" href="#wiki-exemptions">•</a>Multiverse Portals Permissions
 Multiverse-Portals allows you to control who can use portals via permissions! When you create a portal, it automatically creates a permission: `multiverse.portal.access.PORTALNAME`. If a player _has_ `multiverse.portal.access.PORTALNAME`, then they can use that portal.
@@ -24,7 +22,7 @@ If players do not have `multiverse.access.WORLDNAME` (the world access permissio
 Player `fernferret` **has**:   
 `multiverse.portal.access.*` and `multiverse.access.world`   
 **but not**
-`multiverse.access.world3`   
+`multiverse.access.world3`
 
 He will be **denied access** to use *Portal C*.
 
