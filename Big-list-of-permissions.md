@@ -1,10 +1,10 @@
-# Big List Of Permissions
-<!--
+<!--# Big List Of Permissions
+
 TODO: Write this. Sorry. I'm a slacker.
 
 In the meantime, if you want to figure them out for yourselves, here's a list of all permissions (as of 2012-03-03):
 -->
-## Permissions
+# Permissions
 
 <code>multiverse.portal.access.\*</code> - <br>
 <code>multiverse.portal.access._(PORTALNAME)_</code> - Allows a player to use a portal.<br>
