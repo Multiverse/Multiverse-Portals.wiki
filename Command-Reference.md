@@ -89,7 +89,7 @@ Displays information about a portal.
 
 ## <a name="create" href="#wiki-create">•</a>Create Portal
 #### Description:
-Creates a new portal, assuming you have a region selected (use the [wand](#wiki-wand) to select a region). Destination can be set to where you want the portal to go, otherwise it will be set to teleport all players to the position you were at when you created it (`here` can also be used as the destination for the same purpose).
+Creates a new portal, assuming you have a region selected (use the [wand](#wiki-wand) to select a region). Destination can be set to where you want the portal to go (`here` can also be used as the destination to send all players to your location when the portal was created).
 
 Destination can either another portal (`p:portalname`), world (`w:worldname`), position (e:WORLD:X,Y,Z[:PITCH:YAW]), or current position (`here`).
 #### Usage:
