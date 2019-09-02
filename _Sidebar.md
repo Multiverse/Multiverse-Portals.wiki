@@ -1,0 +1,1 @@
+# This wiki is outdated. [Click here to go to the updated Multiverse-Portals wiki home](https://github.com/Multiverse/Multiverse-Core/wiki/Home-(Portals))
